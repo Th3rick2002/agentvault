@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+:root { color-scheme: dark; --canvas: #090b0e; --panel: #0e1116; --line: #1d222b; --muted: #87909f; --lime: #c8f169; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--canvas); color: #edf0f5; font-family: Arial, Helvetica, sans-serif; }
+button, a { -webkit-tap-highlight-color: transparent; }
+::selection { background: #c8f16944; }
+.grid-glow { background-image: linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px); background-size: 48px 48px; mask-image: linear-gradient(to bottom,black,transparent 82%); }
